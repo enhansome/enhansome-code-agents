@@ -113,7 +113,7 @@
                     "open_issues": 255,
                     "owner": "bytedance",
                     "repo": "trae-agent",
-                    "stars": 12226,
+                    "stars": 12227,
                     "topics": [
                       "agent",
                       "llm",
@@ -134,11 +134,11 @@
                     "id": 1043426082,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T00:04:00Z",
-                    "open_issues": 862,
+                    "last_commit": "2026-11-28T18:00:10Z",
+                    "open_issues": 861,
                     "owner": "OpenHands",
                     "repo": "software-agent-sdk",
-                    "stars": 1430,
+                    "stars": 1434,
                     "topics": [
                       "agent",
                       "sdk"
@@ -215,7 +215,7 @@
                     "open_issues": 59,
                     "owner": "scaleapi",
                     "repo": "SWE-bench_Pro-os",
-                    "stars": 575,
+                    "stars": 574,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:54.181Z"
@@ -313,7 +313,7 @@
                     "open_issues": 0,
                     "owner": "liauto-siada",
                     "repo": "siada-cli",
-                    "stars": 90,
+                    "stars": 91,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:54.181Z"
@@ -952,7 +952,7 @@
                 "open_issues": 27,
                 "owner": "ruc-datalab",
                 "repo": "DeepAnalyze",
-                "stars": 4850,
+                "stars": 4849,
                 "topics": [
                   "agent",
                   "agentic",
@@ -998,10 +998,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T18:44:50Z",
-                "open_issues": 364,
+                "open_issues": 365,
                 "owner": "harbor-framework",
                 "repo": "terminal-bench",
-                "stars": 1146,
+                "stars": 1151,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:54.181Z"
@@ -1158,7 +1158,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:32:31.097Z",
+    "last_updated": "2026-11-28T22:48:37.091Z",
     "original_repository_info": {
       "archived": false,
       "description": "A living collection of frontier research on code agents, from the code we build to the worlds we act in.",
