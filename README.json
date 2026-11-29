@@ -113,7 +113,7 @@
                     "open_issues": 255,
                     "owner": "bytedance",
                     "repo": "trae-agent",
-                    "stars": 12227,
+                    "stars": 12226,
                     "topics": [
                       "agent",
                       "llm",
@@ -134,11 +134,11 @@
                     "id": 1043426082,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T18:00:10Z",
-                    "open_issues": 861,
+                    "last_commit": "2026-11-29T20:07:53Z",
+                    "open_issues": 859,
                     "owner": "OpenHands",
                     "repo": "software-agent-sdk",
-                    "stars": 1434,
+                    "stars": 1438,
                     "topics": [
                       "agent",
                       "sdk"
@@ -697,7 +697,7 @@
                     "open_issues": 4,
                     "owner": "peng-weihan",
                     "repo": "SWE-QA-Bench",
-                    "stars": 59,
+                    "stars": 58,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:54.181Z"
@@ -800,7 +800,7 @@
                 "open_issues": 15,
                 "owner": "leigest519",
                 "repo": "ScreenCoder",
-                "stars": 3017,
+                "stars": 3018,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:54.181Z"
@@ -952,7 +952,7 @@
                 "open_issues": 27,
                 "owner": "ruc-datalab",
                 "repo": "DeepAnalyze",
-                "stars": 4849,
+                "stars": 4854,
                 "topics": [
                   "agent",
                   "agentic",
@@ -998,10 +998,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T18:44:50Z",
-                "open_issues": 365,
+                "open_issues": 359,
                 "owner": "harbor-framework",
                 "repo": "terminal-bench",
-                "stars": 1151,
+                "stars": 1155,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:54.181Z"
@@ -1079,6 +1079,27 @@
             },
             {
               "node_type": "item",
+              "title": "Terminal Wrench: A Dataset of 331 Reward-Hackable Environments and 3,632 Exploit Trajectories.Ivan Bercovich, Ivgeni Segal, Kexun Zhang, Shashwat Saxena, Aditi Raghunathan, Ziqian Zhong. arXiv 2026/04.",
+              "description": "few-sh/terminal-wrench",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Dataset of hackable TerminalBench-style tasks and exploit trajectories",
+                "homepage": null,
+                "id": 1205361325,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-09-30T04:56:59Z",
+                "open_issues": 2,
+                "owner": "few-sh",
+                "repo": "terminal-wrench",
+                "stars": 55,
+                "topics": []
+              },
+              "first_seen": "2026-08-29T00:58:54.181Z"
+            },
+            {
+              "node_type": "item",
               "title": "TerminalWorld: Benchmarking Agents on Real-World Terminal Tasks.Zhaoyang Chu, Jiarui Hu, Xingyu Jiang, Pengyu Zou, Han Li, Chao Peng, Peter O'Hearn, Earl T. Barr, Mark Harman, Federica Sarro, et al. arXiv 2026/05.",
               "description": "terminalworld/TerminalWorld",
               "children": [],
@@ -1103,27 +1124,6 @@
                   "llm",
                   "terminal"
                 ]
-              },
-              "first_seen": "2026-08-29T00:58:54.181Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Terminal Wrench: A Dataset of 331 Reward-Hackable Environments and 3,632 Exploit Trajectories.Ivan Bercovich, Ivgeni Segal, Kexun Zhang, Shashwat Saxena, Aditi Raghunathan, Ziqian Zhong. arXiv 2026/04.",
-              "description": "few-sh/terminal-wrench",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Dataset of hackable TerminalBench-style tasks and exploit trajectories",
-                "homepage": null,
-                "id": 1205361325,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-09-30T04:56:59Z",
-                "open_issues": 2,
-                "owner": "few-sh",
-                "repo": "terminal-wrench",
-                "stars": 54,
-                "topics": []
               },
               "first_seen": "2026-08-29T00:58:54.181Z"
             },
@@ -1158,7 +1158,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:48:37.091Z",
+    "last_updated": "2026-11-29T23:09:25.342Z",
     "original_repository_info": {
       "archived": false,
       "description": "A living collection of frontier research on code agents, from the code we build to the worlds we act in.",
