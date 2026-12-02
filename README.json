@@ -110,7 +110,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-02-05T11:21:00Z",
-                    "open_issues": 255,
+                    "open_issues": 269,
                     "owner": "bytedance",
                     "repo": "trae-agent",
                     "stars": 12230,
@@ -134,11 +134,11 @@
                     "id": 1043426082,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-12-01T03:45:03Z",
-                    "open_issues": 876,
+                    "last_commit": "2026-12-02T14:21:30Z",
+                    "open_issues": 889,
                     "owner": "OpenHands",
                     "repo": "software-agent-sdk",
-                    "stars": 1439,
+                    "stars": 1441,
                     "topics": [
                       "agent",
                       "sdk"
@@ -215,7 +215,7 @@
                     "open_issues": 59,
                     "owner": "scaleapi",
                     "repo": "SWE-bench_Pro-os",
-                    "stars": 577,
+                    "stars": 576,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:54.181Z"
@@ -292,7 +292,7 @@
                     "open_issues": 5,
                     "owner": "lingxi-agent",
                     "repo": "Lingxi",
-                    "stars": 259,
+                    "stars": 258,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:54.181Z"
@@ -503,7 +503,7 @@
                     "open_issues": 4,
                     "owner": "facebookresearch",
                     "repo": "cwm",
-                    "stars": 921,
+                    "stars": 922,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:54.181Z"
@@ -751,7 +751,7 @@
                 "open_issues": 1,
                 "owner": "YxuanAr",
                 "repo": "Code-as-Room",
-                "stars": 265,
+                "stars": 266,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:54.181Z"
@@ -800,7 +800,7 @@
                 "open_issues": 15,
                 "owner": "leigest519",
                 "repo": "ScreenCoder",
-                "stars": 3018,
+                "stars": 3017,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:54.181Z"
@@ -952,7 +952,7 @@
                 "open_issues": 27,
                 "owner": "ruc-datalab",
                 "repo": "DeepAnalyze",
-                "stars": 4857,
+                "stars": 4865,
                 "topics": [
                   "agent",
                   "agentic",
@@ -997,11 +997,11 @@
                 "id": 1141514919,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T02:27:30Z",
-                "open_issues": 359,
+                "last_commit": "2026-12-02T10:53:42Z",
+                "open_issues": 360,
                 "owner": "harbor-framework",
                 "repo": "terminal-bench",
-                "stars": 1166,
+                "stars": 1171,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:54.181Z"
@@ -1079,6 +1079,27 @@
             },
             {
               "node_type": "item",
+              "title": "Terminal Wrench: A Dataset of 331 Reward-Hackable Environments and 3,632 Exploit Trajectories.Ivan Bercovich, Ivgeni Segal, Kexun Zhang, Shashwat Saxena, Aditi Raghunathan, Ziqian Zhong. arXiv 2026/04.",
+              "description": "few-sh/terminal-wrench",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Dataset of hackable TerminalBench-style tasks and exploit trajectories",
+                "homepage": null,
+                "id": 1205361325,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-09-30T04:56:59Z",
+                "open_issues": 2,
+                "owner": "few-sh",
+                "repo": "terminal-wrench",
+                "stars": 55,
+                "topics": []
+              },
+              "first_seen": "2026-08-29T00:58:54.181Z"
+            },
+            {
+              "node_type": "item",
               "title": "TerminalWorld: Benchmarking Agents on Real-World Terminal Tasks.Zhaoyang Chu, Jiarui Hu, Xingyu Jiang, Pengyu Zou, Han Li, Chao Peng, Peter O'Hearn, Earl T. Barr, Mark Harman, Federica Sarro, et al. arXiv 2026/05.",
               "description": "terminalworld/TerminalWorld",
               "children": [],
@@ -1103,27 +1124,6 @@
                   "llm",
                   "terminal"
                 ]
-              },
-              "first_seen": "2026-08-29T00:58:54.181Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Terminal Wrench: A Dataset of 331 Reward-Hackable Environments and 3,632 Exploit Trajectories.Ivan Bercovich, Ivgeni Segal, Kexun Zhang, Shashwat Saxena, Aditi Raghunathan, Ziqian Zhong. arXiv 2026/04.",
-              "description": "few-sh/terminal-wrench",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Dataset of hackable TerminalBench-style tasks and exploit trajectories",
-                "homepage": null,
-                "id": 1205361325,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-09-30T04:56:59Z",
-                "open_issues": 2,
-                "owner": "few-sh",
-                "repo": "terminal-wrench",
-                "stars": 54,
-                "topics": []
               },
               "first_seen": "2026-08-29T00:58:54.181Z"
             },
@@ -1158,7 +1158,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:44:45.036Z",
+    "last_updated": "2026-12-02T14:26:56.664Z",
     "original_repository_info": {
       "archived": false,
       "description": "A living collection of frontier research on code agents, from the code we build to the worlds we act in.",
